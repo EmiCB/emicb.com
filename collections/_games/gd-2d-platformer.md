@@ -11,7 +11,7 @@ page_complete: false
 
 asset_root: "/assets/images/games/gd-2d-platformer/"
 featured_image: "platform.png"
-itch_embed_id: 20289551
+itch_embed_id: 21007210
 itch_embed_width: 640
 itch_embed_height: 380
 videos:
@@ -50,6 +50,10 @@ Platformer project for my **GSD 511: Game Development I** course. More descripti
 - Quit with `ESC`
   - Note: Godot's `get_tree().quit()` will freeze web embeds, so please refresh the page after using this functionality
 - Reload the level with `~`
+
+## v0.4 - Lecture Version + Shooting Mechanic & Reskin Implementation (Updated)
+- Shooting doors will unlock them
+- Shooting walls creates platforms so players can build vertical ladders
 
 ## v0.3 - Lecture Version + Shooting Mechanic & Reskin Implementation
 - Enemies traverse platforms and do not fall off edges
