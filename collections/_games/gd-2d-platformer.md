@@ -2,7 +2,7 @@
 layout: game
 
 title: "Fowl Platforms"
-date: 2026-12-04
+date: 2026-12-10
 date_range: "October 2026"
 category: coursework
 course: "GSD 511"
@@ -81,12 +81,36 @@ Platformer project for my **GSD 511: Game Development I** course. More descripti
 - Basic player movement and jumping
 </div></details>
 
+
+
 ## User Testing
 [Link to Play v0.4.1 - Shooting Mechanic Playtest](https://itch.io/embed-upload/21094999?color=333333)
 
 ### Summary of Findings
+> Players had difficulty recognizing that the shooting mechanic was a way to interact with the world until something outside of the game told them.
+
+**Supporting Observations:**
+- P01: needed the hint at 62s, tried the door at 64s, and said "I didn't know it was a door, so I just assumed it was a rectangle to jump on" (Door, 01:10). 
+- P02: shot the lock at 1s, but had read the controls on the itch.io page. They said "It was a banana, so I didn't see it was a weapon until I read the controls" (Q1). 
+- P03: "It looked like a banana so I didn't know it was a weapon," and they never fired their weapon.
+
+> The level design allowed players to bypass obstacles, so the tasks often didn't test the shooting mechanic at all.
+
+**Supporting Observations:**
+- Door task: P01 jumped over it (00:01) and P03 did too (00:03).
+- Enemy task: P01 pushed it off the platform and broke the pathfinding. P03 jumped on it and walked over (00:01). P02 shot it but then stood on its head.
+- Wall task: P03 double-jumped via other level features (00:01). P02 got on top of the wall during the Enemy task (Enemy, 00:20) before Wall task started.
+
+#### Retest Plan
+Update the level layout so that it can teach double jumping, stunning enemies, opening doors, and climbing walls in isolation and in a more intuitive sequence.
+
+I will test with a new batch of players who have no previous experience with this game, and keep the hint and task cutoff times consistent (as well as the neutral task prompts). I would also like to re-test separately with the previous playtesters afterwards if possible, just to get feedback on the changes from players who do have previous expereince.
 
 ### Playtest Document
+Based on the document provided in class, I built a custom web tool with built-in timers to more easily record and synthesize playtest data.
+
+[View Playtest Document for v0.4.1]({{ site.baseurl }}/assets/documents/gd-2d-platformer/shooting_mechanic_playtest_results-v0.4.1.pdf?v={{ site.time | date: "%s" }})
+
 
 ## Level Design & Lighting
 link to specific build version
