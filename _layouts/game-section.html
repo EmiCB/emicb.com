@@ -1,0 +1,61 @@
+---
+layout: default
+---
+<head>
+  <link rel="stylesheet" href="{{ '/assets/css/test.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <!-- Back to parent game -->
+  {%- assign parent_game = site.games | where: "slug", page.parent_game | first -%}
+  {%- if parent_game -%}
+  <p class="game-section-back"><a href="{{ parent_game.url | relative_url }}">← {{ parent_game.title | escape }}</a></p>
+  {%- endif -%}
+
+  <header class="post-header game-page-header">
+    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      {%- if page.build_version -%}
+      <span class="team-type-display">{{ page.build_version }}</span>
+      {%- endif -%}
+      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        {{ page.date | date: date_format }}
+      </time>
+    </p>
+  </header>
+
+  <!-- Playable build -->
+  {% include game-embed.html %}
+
+  <!-- Links -->
+  {%- if page.links -%}
+  <div class="game-links-container">
+    {% for link in page.links %}
+      <a class="game-link-button" tabindex="0" role="button" aria-pressed="false" href="{{ link.url }}">{{ link.name | escape }}</a>
+    {%- endfor -%}
+  </div>
+  {%- endif -%}
+
+  <!-- Content -->
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ content }}
+  </div>
+
+  <a class="u-url" href="{{ page.url | relative_url }}" hidden></a>
+</article>
+
+<!-- Scripts -->
+<script src="{{ '/assets/scripts/theme-toggle.js' | relative_url }}"></script>
+
+<!-- TODO: split out? -->
+<script>
+  document.addEventListener("keydown", e => {
+    if (e.key === "`") {
+      document
+        .querySelectorAll("details.design-documentation")
+        .forEach(d => d.open = !d.open);
+    }
+  });
+</script>

@@ -97,6 +97,7 @@ $carousel-btn-size: 40px;
 $carousel-indicator-width: 30px;
 $carousel-indicator-height: 3px;
 $game-card-image-aspect-ratio: 16 / 9;
+$section-card-image-width: 240px;
 
 // Transitions
 $transition-fast: 0.15s ease;
@@ -592,6 +593,31 @@ $shadow-dark-large: 0 6px 20px rgba(36, 41, 46, 0.6);
     p {
       margin: $spacing-small 0 0 0;
     }
+  }
+}
+
+/* Game Section Cards (sub-page links on a game hub page) */
+.gallery-section.game-section-cards {
+  grid-template-columns: 1fr;
+  
+  .game-card {
+    @media (min-width: $breakpoint-mobile) {
+      flex-direction: row;
+      align-items: center;
+      gap: $spacing-large;
+      text-align: left;
+      
+      img {
+        width: $section-card-image-width;
+        flex-shrink: 0;
+        margin-bottom: 0;
+      }
+    }
+  }
+  
+  .game-section-card-body {
+    flex: 1;
+    min-width: 0;
   }
 }
 
