@@ -43,10 +43,8 @@ Platformer project for my GSD 511 course.
 
 Platformer project for my **GSD 511: Game Development I** course. More description will be added once it takes more shape outside of the tutorial videos.
 
-## Features
-
 <details class="design-documentation">
-<summary>Controls</summary>
+<summary>How to Play</summary>
 <div markdown="1">
 - Move with `A`, `D`
 - Jump with `SPACE`
@@ -61,25 +59,7 @@ Platformer project for my **GSD 511: Game Development I** course. More descripti
 </div></details>
 
 <details class="design-documentation">
-<summary>Features by Version</summary>
+<summary>Asset Attributions</summary>
 <div markdown="1">
-### v0.4 - Lecture Version + Shooting Mechanic & Reskin Implementation (Updated)
-- Shooting doors will unlock them
-- Shooting walls creates platforms so players can build vertical ladders
-
-### v0.3 - Lecture Version + Shooting Mechanic & Reskin Implementation
-- Enemies traverse platforms and do not fall off edges
-- Weapon can be picked up and equipped
-- Multiple firing variations:
-  - Default - single projectile
-  - Burst - 3 projectiles in short sequence
-  - Charge - consumes 2 projectiles, fires a more powerful shot after charging for a time
-- Projectiles stun enemies on hit and give a visible sprite indication
-
-### v0.1 - Lecture Version
-- Main menu utilizing Godot's UI system and `Theme` resource
-- Basic player movement and jumping
-</div></details>
-
-## Asset Attribution
 - All artwork from [Rocky Roads by Esssam on itch.io](https://essssam.itch.io/rocky-roads)
+</div></details>

@@ -17,7 +17,7 @@ itch_embed_width: 640
 itch_embed_height: 380
 ---
 
-[Link to Play v0.4.1 - Shooting Mechanic Playtest](https://itch.io/embed-upload/21094999?color=333333)
+[Link to Play **v0.4.1 - Shooting Mechanic Playtest** on itch.io](https://itch.io/embed-upload/21094999?color=333333)
 
 ### Summary of Findings
 > Players had difficulty recognizing that the shooting mechanic was a way to interact with the world until something outside of the game told them.
