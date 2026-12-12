@@ -5,7 +5,7 @@ title: "Level Design & Lighting"
 date: 2026-12-10
 
 parent_game: "gd-2d-platformer"
-section_order: 1
+section_order: 3
 section_summary: "Based on playtesting, I created a concept sketch, translated it into Godot, and added lighting and level decorations to guide the player."
 build_version: "v0.5.0"
 

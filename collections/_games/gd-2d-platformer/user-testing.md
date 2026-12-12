@@ -5,13 +5,13 @@ title: "User Testing"
 date: 2026-12-10
 
 parent_game: "gd-2d-platformer"
-section_order: 1
+section_order: 4
 section_summary: "Players didn't realize the shooting mechanic was a way to interact with the world until something outside of the game told them."
 build_version: "v0.4.1"
 
 asset_root: "/assets/images/games/gd-2d-platformer/"
-featured_image: "cover.png"
-section_image: "cover.png"
+featured_image: "playtest-version.png"
+section_image: "playtest-version.png"
 itch_embed_id: 21094999
 itch_embed_width: 640
 itch_embed_height: 380
