@@ -1,7 +1,7 @@
 ---
 layout: game
 
-title: "On-Rails Space Shooter - Combat Prototype"
+title: "On-Rails Underwater Shooter - Beta"
 date: 2026-12-16
 date_range: "December 2026"
 category: coursework
@@ -65,6 +65,8 @@ The current version of this game is a combat prototype following in-class lectur
 </div></details>
 
 ## Gameplay Loop
+![]({{ site.baseurl }}/assets/images/games/on-rails/on-rails-gameplay-loop.png)
+
 
 ## v0.3.0 - Beta
 - **Visual Overhaul** - replaced all placeholder assets with new themed ones
