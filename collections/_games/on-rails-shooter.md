@@ -2,18 +2,18 @@
 layout: game
 
 title: "On-Rails Space Shooter - Combat Prototype"
-date: 2026-11-08
-date_range: "October 2026"
+date: 2026-12-16
+date_range: "December 2026"
 category: coursework
 course: "GSD 551"
 status: in-development
 page_complete: false
 
 asset_root: "/assets/images/games/on-rails/"
-featured_image: "on-rails.png"
-itch_embed_id: 20379593
-itch_embed_width: 640
-itch_embed_height: 380
+featured_image: "underwater.png"
+itch_embed_id: 21516827
+itch_embed_width: 1280
+itch_embed_height: 720
 videos:
 gallery:
 
@@ -37,7 +37,7 @@ links:
   icon:
 ---
 
-On-rails style space shooter for my GSD 551 course.
+On-rails style shooter for my GSD 551 course.
 
 <!--more-->
 
@@ -64,6 +64,15 @@ The current version of this game is a combat prototype following in-class lectur
 - Double-tap `LB` or `RB` to perform a barrel roll (left or right)
 </div></details>
 
+## Gameplay Loop
+
+## v0.3.0 - Beta
+- **Visual Overhaul** - replaced all placeholder assets with new themed ones
+- **VFX** - added visual effects using Unity's particle system
+- **Enemy Encounters** - configurable enemy encounters where flight path, formation, and entry time can be set
+- **Multi-phase Boss Battle** - full boss battle to end the game
+  - **Boss Weak Points** - areas to damage the boss that change during each phase
+
 ## v0.2.0 - Enemy Systems Prototype
 - **Enemy System Refactor** - now uses `Enemy.cs` as a base class and Prefab variants to support multiple specialized enemy types
 - **Scout Enemy** - moves side-to-side horizontally in player's path
@@ -85,6 +94,11 @@ The current version of this game is a combat prototype following in-class lectur
 
 ## Asset Attributions
 - Currently, all prototype assets are made with Unity primitive shapes
+- UI: https://minkmin.itch.io/hyper-starter-pack
+- Models: 
+  - https://atomicrealm.itch.io/ocean-assets-starter
+  - https://quaternius.itch.io/lowpoly-animated-fish
+  - https://zenthrall.itch.io/psx-sea-leviathan-free-sample
 
 ## Design Documentation
 Section coming soon

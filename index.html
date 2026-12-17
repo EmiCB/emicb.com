@@ -33,7 +33,7 @@ layout: home
   <h2 class="center-text">Recent Games</h2>
   
   <div class="gallery-section">
-    {% assign recent_games = site.games | reverse %}
+    {% assign recent_games = site.games | where_exp: "game", "game.parent_game == nil" | reverse %}
     {% for game in recent_games limit:3 %}
       <article class="game-card{% if game.is_draft %} is-draft{% endif %}">
         <!-- Draft badge -->
