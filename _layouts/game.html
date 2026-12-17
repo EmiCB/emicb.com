@@ -85,6 +85,9 @@ layout: default
   {%- assign game_sections = site.games | where: "parent_game", page.slug | sort: "section_order" -%}
   {%- if game_sections.size > 0 -%}
   {%- assign section_fallback_image = '/assets/images/500x300.png' -%}
+  <div class="post-content">
+    <h2>Design Write-ups</h2>
+  </div>
   <div class="gallery-section game-section-cards">
     {% for section in game_sections %}
     <article class="game-card">
