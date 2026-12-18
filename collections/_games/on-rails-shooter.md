@@ -1,19 +1,19 @@
 ---
 layout: game
 
-title: "On-Rails Underwater Shooter - Beta"
-date: 2026-12-16
+title: "Dinner for the Deep"
+date: 2026-12-17
 date_range: "December 2026"
 category: coursework
 course: "GSD 551"
-status: in-development
-page_complete: false
+status: shipped
+page_complete: true
 
 asset_root: "/assets/images/games/on-rails/"
 featured_image: "underwater.png"
-itch_embed_id: 21516827
-itch_embed_width: 1280
-itch_embed_height: 720
+itch_embed_id: 21560011
+itch_embed_width: 980
+itch_embed_height: 620
 videos:
 gallery:
 
@@ -27,6 +27,10 @@ tags:
 # Team Info
 team_type: "solo"
 my_role: "Programmer"
+
+# Design Focus Tags
+design_tags:
+- Level
 
 links:
 - name: "Play on itch.io"
